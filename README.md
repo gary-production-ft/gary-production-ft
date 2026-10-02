@@ -2,9 +2,6 @@
 <h3 align="center">A passionate Fullstack & AIML developer from India</h3>
 
 
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=gary-production-ft" alt="gary-production-ft" /></a> </p>
-
 - 🔭 I’m currently working on [Smriti Saathi](smritisathi90.netlify.app)
 
 - 🌱 I’m currently learning **AIML & Langchain**
