@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Om Pawar</h1>
 <h3 align="center">A passionate Fullstack & AIML developer from India</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=gary-production-ft&label=Profile%20views&color=0e75b6&style=flat" alt="gary-production-ft" /> </p>
+
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=gary-production-ft" alt="gary-production-ft" /></a> </p>
 
