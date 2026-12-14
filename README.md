@@ -12,7 +12,8 @@
 
 - 👯 I’m looking to collaborate on **Real World Projects**
 
-- 👨‍💻 All of my projects are available at [portgary.netlify.app](portgary.netlify.app)
+- 👨‍💻 All of my projects are available at (https://portfolioftgary.vercel.app/)
+))
 
 - 💬 Ask me about **Flutter,React,AI Models**
 
