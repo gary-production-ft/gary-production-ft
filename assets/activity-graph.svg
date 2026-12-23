@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="26-Week Contribution Activity Wave">
+  <defs>
+    <linearGradient id="waveBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B16"/>
+      <stop offset="100%" stop-color="#0C1427"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C5CFC"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="areaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#7C5CFC" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="260" rx="16" fill="url(#waveBg)" stroke="#1E293B" stroke-width="1.5"/>
+
+  <circle cx="28" cy="28" r="4.5" fill="#22D3EE">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="42" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2" fill="#22D3EE">
+    CONTRIBUTION ACTIVITY · LAST 26 WEEKS
+  </text>
+  <text x="1172" y="32" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600" fill="#94A3B8">
+    Peak: 94/wk · 12m Total: 264
+  </text>
+
+  <line x1="56" y1="220.0" x2="1172" y2="220.0" stroke="#1E293B" stroke-dasharray="4 4"/>
+  <text x="46" y="224" text-anchor="end" font-family="ui-monospace, monospace" font-size="10.5" fill="#64748B">0</text>
+  <line x1="56" y1="141.0" x2="1172" y2="141.0" stroke="#1E293B" stroke-dasharray="4 4"/>
+  <text x="46" y="145" text-anchor="end" font-family="ui-monospace, monospace" font-size="10.5" fill="#64748B">47</text>
+  <line x1="56" y1="62.0" x2="1172" y2="62.0" stroke="#1E293B" stroke-dasharray="4 4"/>
+  <text x="46" y="66" text-anchor="end" font-family="ui-monospace, monospace" font-size="10.5" fill="#64748B">94</text>
+  <path d="M 56.0 220.0 C 78.3 220.0, 78.3 220.0, 100.6 220.0 C 123.0 220.0, 123.0 220.0, 145.3 220.0 C 167.6 220.0, 167.6 220.0, 189.9 220.0 C 212.2 220.0, 212.2 220.0, 234.6 220.0 C 256.9 220.0, 256.9 220.0, 279.2 220.0 C 301.5 220.0, 301.5 220.0, 323.8 220.0 C 346.2 220.0, 346.2 220.0, 368.5 220.0 C 390.8 220.0, 390.8 220.0, 413.1 220.0 C 435.4 220.0, 435.4 220.0, 457.8 220.0 C 480.1 220.0, 480.1 220.0, 502.4 220.0 C 524.7 220.0, 524.7 220.0, 547.0 220.0 C 569.4 220.0, 569.4 220.0, 591.7 220.0 C 614.0 220.0, 614.0 164.5, 636.3 164.5 C 658.6 164.5, 658.6 149.4, 681.0 149.4 C 703.3 149.4, 703.3 191.4, 725.6 191.4 C 747.9 191.4, 747.9 220.0, 770.2 220.0 C 792.6 220.0, 792.6 220.0, 814.9 220.0 C 837.2 220.0, 837.2 220.0, 859.5 220.0 C 881.8 220.0, 881.8 201.5, 904.2 201.5 C 926.5 201.5, 926.5 189.7, 948.8 189.7 C 971.1 189.7, 971.1 179.7, 993.4 179.7 C 1015.8 179.7, 1015.8 220.0, 1038.1 220.0 C 1060.4 220.0, 1060.4 215.0, 1082.7 215.0 C 1105.0 215.0, 1105.0 62.0, 1127.4 62.0 C 1149.7 62.0, 1149.7 196.5, 1172.0 196.5 L 1172.0 220.0 L 56.0 220.0 Z" fill="url(#areaGrad)"/>
+  <path d="M 56.0 220.0 C 78.3 220.0, 78.3 220.0, 100.6 220.0 C 123.0 220.0, 123.0 220.0, 145.3 220.0 C 167.6 220.0, 167.6 220.0, 189.9 220.0 C 212.2 220.0, 212.2 220.0, 234.6 220.0 C 256.9 220.0, 256.9 220.0, 279.2 220.0 C 301.5 220.0, 301.5 220.0, 323.8 220.0 C 346.2 220.0, 346.2 220.0, 368.5 220.0 C 390.8 220.0, 390.8 220.0, 413.1 220.0 C 435.4 220.0, 435.4 220.0, 457.8 220.0 C 480.1 220.0, 480.1 220.0, 502.4 220.0 C 524.7 220.0, 524.7 220.0, 547.0 220.0 C 569.4 220.0, 569.4 220.0, 591.7 220.0 C 614.0 220.0, 614.0 164.5, 636.3 164.5 C 658.6 164.5, 658.6 149.4, 681.0 149.4 C 703.3 149.4, 703.3 191.4, 725.6 191.4 C 747.9 191.4, 747.9 220.0, 770.2 220.0 C 792.6 220.0, 792.6 220.0, 814.9 220.0 C 837.2 220.0, 837.2 220.0, 859.5 220.0 C 881.8 220.0, 881.8 201.5, 904.2 201.5 C 926.5 201.5, 926.5 189.7, 948.8 189.7 C 971.1 189.7, 971.1 179.7, 993.4 179.7 C 1015.8 179.7, 1015.8 220.0, 1038.1 220.0 C 1060.4 220.0, 1060.4 215.0, 1082.7 215.0 C 1105.0 215.0, 1105.0 62.0, 1127.4 62.0 C 1149.7 62.0, 1149.7 196.5, 1172.0 196.5" fill="none" stroke="url(#lineGrad)" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="636.3" cy="164.5" r="4.5" fill="#070B16" stroke="#34D399" stroke-width="2.2"/>
+  <circle cx="681.0" cy="149.4" r="4.5" fill="#070B16" stroke="#34D399" stroke-width="2.2"/>
+  <circle cx="725.6" cy="191.4" r="4.5" fill="#070B16" stroke="#34D399" stroke-width="2.2"/>
+  <circle cx="904.2" cy="201.5" r="4.5" fill="#070B16" stroke="#34D399" stroke-width="2.2"/>
+  <circle cx="948.8" cy="189.7" r="4.5" fill="#070B16" stroke="#34D399" stroke-width="2.2"/>
+  <circle cx="993.4" cy="179.7" r="4.5" fill="#070B16" stroke="#34D399" stroke-width="2.2"/>
+  <circle cx="1082.7" cy="215.0" r="4.5" fill="#070B16" stroke="#34D399" stroke-width="2.2"/>
+  <circle cx="1127.4" cy="62.0" r="4.5" fill="#070B16" stroke="#34D399" stroke-width="2.2"/>
+  <circle cx="1172.0" cy="196.5" r="4.5" fill="#070B16" stroke="#34D399" stroke-width="2.2"/>
+
+  <text x="56" y="244" font-family="ui-monospace, monospace" font-size="10.5" fill="#64748B">26 weeks ago</text>
+  <text x="1172" y="244" text-anchor="end" font-family="ui-monospace, monospace" font-size="10.5" fill="#34D399">This week</text>
+</svg>

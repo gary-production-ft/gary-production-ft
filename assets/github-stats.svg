@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 230" width="580" height="230" role="img" aria-label="Om Pawar GitHub Telemetry">
+  <defs>
+    <linearGradient id="cardBg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B16"/>
+      <stop offset="100%" stop-color="#0E162B"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7C5CFC"/>
+      <stop offset="55%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="580" height="230" rx="16" fill="url(#cardBg1)" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <circle cx="26" cy="28" r="4.5" fill="#34D399">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="40" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#22D3EE">
+    GITHUB TELEMETRY · @GARY-PRODUCTION-FT
+  </text>
+
+  <!-- 2x2 Stat Tiles -->
+  <g transform="translate(22, 54)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif">
+    <rect x="0" y="0" width="176" height="72" rx="10" fill="#0F172A" stroke="#7C5CFC" stroke-opacity="0.45"/>
+    <text x="14" y="22" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#A78BFA">CONTRIBUTIONS (12M)</text>
+    <text x="14" y="54" font-size="26" font-weight="800" fill="#F8FAFC">264</text>
+
+    <rect x="190" y="0" width="176" height="72" rx="10" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.45"/>
+    <text x="204" y="22" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#67E8F9">COMMITS (12M)</text>
+    <text x="204" y="54" font-size="26" font-weight="800" fill="#F8FAFC">242</text>
+
+    <rect x="0" y="84" width="176" height="72" rx="10" fill="#0F172A" stroke="#34D399" stroke-opacity="0.45"/>
+    <text x="14" y="106" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#6EE7B7">REPOSITORIES</text>
+    <text x="14" y="138" font-size="24" font-weight="800" fill="#F8FAFC">24 <tspan font-size="12" font-weight="600" fill="#94A3B8">public · 27 total</tspan></text>
+
+    <rect x="190" y="84" width="176" height="72" rx="10" fill="#0F172A" stroke="#FBBF24" stroke-opacity="0.45"/>
+    <text x="204" y="106" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#FDE68A">STREAK · ACTIVE DAYS</text>
+    <text x="204" y="138" font-size="24" font-weight="800" fill="#F8FAFC">3d <tspan font-size="12" font-weight="600" fill="#94A3B8">(23d active)</tspan></text>
+  </g>
+
+  <!-- Right Gauge -->
+  <g transform="translate(480, 122)">
+    <circle cx="0" cy="0" r="46" fill="none" stroke="#1E293B" stroke-width="9"/>
+    <circle cx="0" cy="0" r="46" fill="none" stroke="url(#ringGrad)" stroke-width="9" stroke-linecap="round"
+            stroke-dasharray="264.9 289.0" transform="rotate(-90)">
+      <animate attributeName="stroke-opacity" values="0.85;1;0.85" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <text x="0" y="4" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="22" font-weight="800" fill="#F8FAFC">
+      92%
+    </text>
+    <text x="0" y="21" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#94A3B8">
+      COMMIT SHARE
+    </text>
+    <text x="0" y="78" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#94A3B8">
+      Best: 3d · Stars: 0 · Followers: 4
+    </text>
+  </g>
+</svg>

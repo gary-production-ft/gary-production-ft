@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 230" width="580" height="230" role="img" aria-label="Most Used Languages across Repositories">
+  <defs>
+    <linearGradient id="cardBg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B16"/>
+      <stop offset="100%" stop-color="#0E162B"/>
+    </linearGradient>
+    <clipPath id="barClip">
+      <rect x="0" y="0" width="536" height="12" rx="6"/>
+    </clipPath>
+  </defs>
+
+  <rect width="580" height="230" rx="16" fill="url(#cardBg2)" stroke="#1E293B" stroke-width="1.5"/>
+
+  <circle cx="26" cy="28" r="4.5" fill="#7C5CFC">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="40" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#22D3EE">
+    TOP LANGUAGES · REPOSITORY BYTE BREAKDOWN
+  </text>
+
+  <!-- Stacked Spectrum Bar -->
+  <g transform="translate(22, 54)" clip-path="url(#barClip)">
+    <rect x="0" y="0" width="536" height="12" fill="#1E293B"/>
+    <rect x="0.0" y="0" width="171.3" height="12" fill="#00B4AB"/>
+      <rect x="171.3" y="0" width="159.4" height="12" fill="#3178c6"/>
+      <rect x="330.7" y="0" width="95.4" height="12" fill="#e34c26"/>
+      <rect x="426.1" y="0" width="80.8" height="12" fill="#f1e05a"/>
+      <rect x="506.9" y="0" width="14.7" height="12" fill="#663399"/>
+      <rect x="521.6" y="0" width="4.9" height="12" fill="#3572A5"/>
+  </g>
+
+  <!-- Language Rows -->
+  <g transform="translate(22, 90)">
+    <g transform="translate(0, 0)">
+      <circle cx="6" cy="7" r="4.5" fill="#00B4AB"/>
+      <text x="18" y="11" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="600" fill="#F8FAFC">Dart</text>
+      <text x="246" y="11" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#CBD5E1">32.0%</text>
+      <rect x="0" y="19" width="246" height="6" rx="3" fill="#1E293B"/>
+      <rect x="0" y="19" width="79" height="6" rx="3" fill="#00B4AB">
+        <animate attributeName="opacity" values="0.82;1;0.82" dur="2.4s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <g transform="translate(274, 0)">
+      <circle cx="6" cy="7" r="4.5" fill="#3178c6"/>
+      <text x="18" y="11" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="600" fill="#F8FAFC">TypeScript</text>
+      <text x="246" y="11" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#CBD5E1">29.7%</text>
+      <rect x="0" y="19" width="246" height="6" rx="3" fill="#1E293B"/>
+      <rect x="0" y="19" width="73" height="6" rx="3" fill="#3178c6">
+        <animate attributeName="opacity" values="0.82;1;0.82" dur="2.6999999999999997s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <g transform="translate(0, 40)">
+      <circle cx="6" cy="7" r="4.5" fill="#e34c26"/>
+      <text x="18" y="11" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="600" fill="#F8FAFC">HTML</text>
+      <text x="246" y="11" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#CBD5E1">17.8%</text>
+      <rect x="0" y="19" width="246" height="6" rx="3" fill="#1E293B"/>
+      <rect x="0" y="19" width="44" height="6" rx="3" fill="#e34c26">
+        <animate attributeName="opacity" values="0.82;1;0.82" dur="3s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <g transform="translate(274, 40)">
+      <circle cx="6" cy="7" r="4.5" fill="#f1e05a"/>
+      <text x="18" y="11" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="600" fill="#F8FAFC">JavaScript</text>
+      <text x="246" y="11" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#CBD5E1">15.1%</text>
+      <rect x="0" y="19" width="246" height="6" rx="3" fill="#1E293B"/>
+      <rect x="0" y="19" width="37" height="6" rx="3" fill="#f1e05a">
+        <animate attributeName="opacity" values="0.82;1;0.82" dur="3.3s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <g transform="translate(0, 80)">
+      <circle cx="6" cy="7" r="4.5" fill="#663399"/>
+      <text x="18" y="11" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="600" fill="#F8FAFC">CSS</text>
+      <text x="246" y="11" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#CBD5E1">2.7%</text>
+      <rect x="0" y="19" width="246" height="6" rx="3" fill="#1E293B"/>
+      <rect x="0" y="19" width="7" height="6" rx="3" fill="#663399">
+        <animate attributeName="opacity" values="0.82;1;0.82" dur="3.5999999999999996s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <g transform="translate(274, 80)">
+      <circle cx="6" cy="7" r="4.5" fill="#3572A5"/>
+      <text x="18" y="11" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="600" fill="#F8FAFC">Python</text>
+      <text x="246" y="11" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#CBD5E1">0.9%</text>
+      <rect x="0" y="19" width="246" height="6" rx="3" fill="#1E293B"/>
+      <rect x="0" y="19" width="6" height="6" rx="3" fill="#3572A5">
+        <animate attributeName="opacity" values="0.82;1;0.82" dur="3.9s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+</svg>
