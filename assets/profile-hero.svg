@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="100%" role="img" aria-label="Hi, I'm Om Pawar — Fullstack & AIML Developer from India">
+  <defs>
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="50%" stop-color="#0C1326"/>
+      <stop offset="100%" stop-color="#0A182E"/>
+    </linearGradient>
+    <radialGradient id="glowViolet" cx="20%" cy="25%" r="55%">
+      <stop offset="0%" stop-color="#7C5CFC" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#7C5CFC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="85%" cy="65%" r="50%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#C4B5FD"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="trackPulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C5CFC" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94A3B8" fill-opacity="0.16"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="340" rx="20" fill="url(#heroBg)"/>
+  <rect width="1200" height="340" rx="20" fill="url(#dots)"/>
+  <rect width="1200" height="340" rx="20" fill="url(#glowViolet)">
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="6s" repeatCount="indefinite"/>
+  </rect>
+  <rect width="1200" height="340" rx="20" fill="url(#glowCyan)">
+    <animate attributeName="opacity" values="0.65;0.95;0.65" dur="8s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="1" y="1" width="1198" height="338" rx="19" fill="none" stroke="#334155" stroke-opacity="0.6" stroke-width="1.5"/>
+
+  <!-- Bottom Signal Pulse Track -->
+  <line x1="60" y1="292" x2="1140" y2="292" stroke="#1E293B" stroke-width="2"/>
+  <line x1="60" y1="292" x2="1140" y2="292" stroke="url(#trackPulse)" stroke-width="3" stroke-dasharray="180 900">
+    <animate attributeName="stroke-dashoffset" from="1080" to="0" dur="3.8s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- Left Content -->
+  <g transform="translate(62, 58)">
+    <!-- Live pill -->
+    <rect x="0" y="0" width="328" height="28" rx="14" fill="#1E1B4B" fill-opacity="0.75" stroke="#7C5CFC" stroke-opacity="0.55"/>
+    <circle cx="16" cy="14" r="4.5" fill="#34D399">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="30" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#E2E8F0">
+      INDIA · OPEN FOR REAL-WORLD PROJECTS
+    </text>
+
+    <!-- Title -->
+    <text x="0" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="56" font-weight="800" letter-spacing="-1.2" fill="url(#nameGrad)">
+      Hi, I'm Om Pawar
+    </text>
+    <text x="0" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="22" font-weight="500" fill="#CBD5E1">
+      Fullstack &amp; AI/ML Developer · Building intelligent products end-to-end
+    </text>
+
+    <!-- Chips -->
+    <g transform="translate(0, 162)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">
+      <rect x="0" y="0" width="132" height="34" rx="10" fill="#0F172A" stroke="#7C5CFC" stroke-opacity="0.65"/>
+      <text x="66" y="21" text-anchor="middle" fill="#C4B5FD">AIML &amp; LangChain</text>
+
+      <rect x="146" y="0" width="114" height="34" rx="10" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.65"/>
+      <text x="203" y="21" text-anchor="middle" fill="#67E8F9">React &amp; MERN</text>
+
+      <rect x="274" y="0" width="130" height="34" rx="10" fill="#0F172A" stroke="#34D399" stroke-opacity="0.65"/>
+      <text x="339" y="21" text-anchor="middle" fill="#6EE7B7">Flutter &amp; Mobile</text>
+
+      <rect x="418" y="0" width="128" height="34" rx="10" fill="#0F172A" stroke="#FBBF24" stroke-opacity="0.65"/>
+      <text x="482" y="21" text-anchor="middle" fill="#FDE68A">AI Models &amp; CV</text>
+    </g>
+  </g>
+
+  <!-- Animated AI / Fullstack Orbit Emblem -->
+  <g transform="translate(990, 152)">
+    <circle cx="0" cy="0" r="98" fill="none" stroke="#22D3EE" stroke-opacity="0.24" stroke-width="1.5" stroke-dasharray="8 8">
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="18s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="76" fill="none" stroke="#7C5CFC" stroke-opacity="0.4" stroke-width="1.5" stroke-dasharray="14 6">
+      <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="12s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Orbiting Satellites -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="9s" repeatCount="indefinite"/>
+      <circle cx="98" cy="0" r="5.5" fill="#22D3EE"/>
+      <circle cx="-98" cy="0" r="4.5" fill="#34D399"/>
+    </g>
+
+    <!-- Neural Core -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,-4;0,4;0,-4" dur="4s" repeatCount="indefinite"/>
+      <polygon points="0,-46 40,-23 40,23 0,46 -40,23 -40,-23" fill="#111827" stroke="#7C5CFC" stroke-width="2.5"/>
+      <line x1="-22" y1="-12" x2="22" y2="-12" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.5"/>
+      <line x1="-22" y1="12" x2="22" y2="12" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.5"/>
+      <line x1="-22" y1="-12" x2="22" y2="12" stroke="#7C5CFC" stroke-opacity="0.7" stroke-width="1.5"/>
+      <line x1="-22" y1="12" x2="22" y2="-12" stroke="#34D399" stroke-opacity="0.7" stroke-width="1.5"/>
+      <circle cx="-22" cy="-12" r="4.5" fill="#7C5CFC"/>
+      <circle cx="22" cy="-12" r="4.5" fill="#22D3EE"/>
+      <circle cx="-22" cy="12" r="4.5" fill="#34D399"/>
+      <circle cx="22" cy="12" r="4.5" fill="#FBBF24"/>
+      <circle cx="0" cy="0" r="6" fill="#F8FAFC">
+        <animate attributeName="r" values="5;7;5" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <text x="0" y="122" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" letter-spacing="1.6" fill="#94A3B8">
+      @GARY-PRODUCTION-FT
+    </text>
+  </g>
+</svg>

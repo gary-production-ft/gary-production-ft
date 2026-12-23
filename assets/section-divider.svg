@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 26" width="100%" role="presentation">
+  <defs>
+    <linearGradient id="divPulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C5CFC" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="20" y1="13" x2="1180" y2="13" stroke="#1E293B" stroke-width="1.5"/>
+  <line x1="20" y1="13" x2="1180" y2="13" stroke="url(#divPulse)" stroke-width="2.5" stroke-dasharray="160 1000">
+    <animate attributeName="stroke-dashoffset" from="1160" to="0" dur="3.5s" repeatCount="indefinite"/>
+  </line>
+</svg>
