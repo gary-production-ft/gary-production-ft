@@ -25,36 +25,36 @@
   <g transform="translate(22, 54)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif">
     <rect x="0" y="0" width="176" height="72" rx="10" fill="#0F172A" stroke="#7C5CFC" stroke-opacity="0.45"/>
     <text x="14" y="22" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#A78BFA">CONTRIBUTIONS (12M)</text>
-    <text x="14" y="54" font-size="26" font-weight="800" fill="#F8FAFC">264</text>
+    <text x="14" y="54" font-size="26" font-weight="800" fill="#F8FAFC">276</text>
 
     <rect x="190" y="0" width="176" height="72" rx="10" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.45"/>
     <text x="204" y="22" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#67E8F9">COMMITS (12M)</text>
-    <text x="204" y="54" font-size="26" font-weight="800" fill="#F8FAFC">242</text>
+    <text x="204" y="54" font-size="26" font-weight="800" fill="#F8FAFC">252</text>
 
     <rect x="0" y="84" width="176" height="72" rx="10" fill="#0F172A" stroke="#34D399" stroke-opacity="0.45"/>
     <text x="14" y="106" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#6EE7B7">REPOSITORIES</text>
-    <text x="14" y="138" font-size="24" font-weight="800" fill="#F8FAFC">24 <tspan font-size="12" font-weight="600" fill="#94A3B8">public · 27 total</tspan></text>
+    <text x="14" y="138" font-size="24" font-weight="800" fill="#F8FAFC">26 <tspan font-size="12" font-weight="600" fill="#94A3B8">public · 26 total</tspan></text>
 
     <rect x="190" y="84" width="176" height="72" rx="10" fill="#0F172A" stroke="#FBBF24" stroke-opacity="0.45"/>
     <text x="204" y="106" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#FDE68A">STREAK · ACTIVE DAYS</text>
-    <text x="204" y="138" font-size="24" font-weight="800" fill="#F8FAFC">3d <tspan font-size="12" font-weight="600" fill="#94A3B8">(23d active)</tspan></text>
+    <text x="204" y="138" font-size="24" font-weight="800" fill="#F8FAFC">4d <tspan font-size="12" font-weight="600" fill="#94A3B8">(25d active)</tspan></text>
   </g>
 
   <!-- Right Gauge -->
   <g transform="translate(480, 122)">
     <circle cx="0" cy="0" r="46" fill="none" stroke="#1E293B" stroke-width="9"/>
     <circle cx="0" cy="0" r="46" fill="none" stroke="url(#ringGrad)" stroke-width="9" stroke-linecap="round"
-            stroke-dasharray="264.9 289.0" transform="rotate(-90)">
+            stroke-dasharray="263.9 289.0" transform="rotate(-90)">
       <animate attributeName="stroke-opacity" values="0.85;1;0.85" dur="3s" repeatCount="indefinite"/>
     </circle>
     <text x="0" y="4" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="22" font-weight="800" fill="#F8FAFC">
-      92%
+      91%
     </text>
     <text x="0" y="21" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#94A3B8">
       COMMIT SHARE
     </text>
     <text x="0" y="78" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#94A3B8">
-      Best: 3d · Stars: 0 · Followers: 4
+      Best: 4d · Stars: 0 · Followers: 4
     </text>
   </g>
 </svg>
