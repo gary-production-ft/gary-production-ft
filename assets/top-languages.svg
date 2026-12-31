@@ -21,12 +21,12 @@
   <!-- Stacked Spectrum Bar -->
   <g transform="translate(22, 54)" clip-path="url(#barClip)">
     <rect x="0" y="0" width="536" height="12" fill="#1E293B"/>
-    <rect x="0.0" y="0" width="226.7" height="12" fill="#3178c6"/>
-      <rect x="226.7" y="0" width="108.5" height="12" fill="#00B4AB"/>
-      <rect x="335.1" y="0" width="90.5" height="12" fill="#e34c26"/>
-      <rect x="425.6" y="0" width="80.9" height="12" fill="#f1e05a"/>
-      <rect x="506.5" y="0" width="16.4" height="12" fill="#663399"/>
-      <rect x="522.9" y="0" width="4.6" height="12" fill="#f34b7d"/>
+    <rect x="0.0" y="0" width="228.3" height="12" fill="#3178c6"/>
+      <rect x="228.3" y="0" width="107.4" height="12" fill="#00B4AB"/>
+      <rect x="335.7" y="0" width="89.6" height="12" fill="#e34c26"/>
+      <rect x="425.3" y="0" width="80.1" height="12" fill="#f1e05a"/>
+      <rect x="505.5" y="0" width="16.2" height="12" fill="#663399"/>
+      <rect x="521.7" y="0" width="5.4" height="12" fill="#3572A5"/>
   </g>
 
   <!-- Language Rows -->
@@ -34,34 +34,34 @@
     <g transform="translate(0, 0)">
       <circle cx="6" cy="7" r="4.5" fill="#3178c6"/>
       <text x="18" y="11" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="600" fill="#F8FAFC">TypeScript</text>
-      <text x="246" y="11" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#CBD5E1">42.3%</text>
+      <text x="246" y="11" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#CBD5E1">42.6%</text>
       <rect x="0" y="19" width="246" height="6" rx="3" fill="#1E293B"/>
-      <rect x="0" y="19" width="104" height="6" rx="3" fill="#3178c6">
+      <rect x="0" y="19" width="105" height="6" rx="3" fill="#3178c6">
         <animate attributeName="opacity" values="0.82;1;0.82" dur="2.4s" repeatCount="indefinite"/>
       </rect>
     </g>
     <g transform="translate(274, 0)">
       <circle cx="6" cy="7" r="4.5" fill="#00B4AB"/>
       <text x="18" y="11" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="600" fill="#F8FAFC">Dart</text>
-      <text x="246" y="11" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#CBD5E1">20.2%</text>
+      <text x="246" y="11" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#CBD5E1">20.0%</text>
       <rect x="0" y="19" width="246" height="6" rx="3" fill="#1E293B"/>
-      <rect x="0" y="19" width="50" height="6" rx="3" fill="#00B4AB">
+      <rect x="0" y="19" width="49" height="6" rx="3" fill="#00B4AB">
         <animate attributeName="opacity" values="0.82;1;0.82" dur="2.6999999999999997s" repeatCount="indefinite"/>
       </rect>
     </g>
     <g transform="translate(0, 40)">
       <circle cx="6" cy="7" r="4.5" fill="#e34c26"/>
       <text x="18" y="11" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="600" fill="#F8FAFC">HTML</text>
-      <text x="246" y="11" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#CBD5E1">16.9%</text>
+      <text x="246" y="11" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#CBD5E1">16.7%</text>
       <rect x="0" y="19" width="246" height="6" rx="3" fill="#1E293B"/>
-      <rect x="0" y="19" width="42" height="6" rx="3" fill="#e34c26">
+      <rect x="0" y="19" width="41" height="6" rx="3" fill="#e34c26">
         <animate attributeName="opacity" values="0.82;1;0.82" dur="3s" repeatCount="indefinite"/>
       </rect>
     </g>
     <g transform="translate(274, 40)">
       <circle cx="6" cy="7" r="4.5" fill="#f1e05a"/>
       <text x="18" y="11" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="600" fill="#F8FAFC">JavaScript</text>
-      <text x="246" y="11" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#CBD5E1">15.1%</text>
+      <text x="246" y="11" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#CBD5E1">15.0%</text>
       <rect x="0" y="19" width="246" height="6" rx="3" fill="#1E293B"/>
       <rect x="0" y="19" width="37" height="6" rx="3" fill="#f1e05a">
         <animate attributeName="opacity" values="0.82;1;0.82" dur="3.3s" repeatCount="indefinite"/>
@@ -70,18 +70,18 @@
     <g transform="translate(0, 80)">
       <circle cx="6" cy="7" r="4.5" fill="#663399"/>
       <text x="18" y="11" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="600" fill="#F8FAFC">CSS</text>
-      <text x="246" y="11" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#CBD5E1">3.1%</text>
+      <text x="246" y="11" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#CBD5E1">3.0%</text>
       <rect x="0" y="19" width="246" height="6" rx="3" fill="#1E293B"/>
-      <rect x="0" y="19" width="8" height="6" rx="3" fill="#663399">
+      <rect x="0" y="19" width="7" height="6" rx="3" fill="#663399">
         <animate attributeName="opacity" values="0.82;1;0.82" dur="3.5999999999999996s" repeatCount="indefinite"/>
       </rect>
     </g>
     <g transform="translate(274, 80)">
-      <circle cx="6" cy="7" r="4.5" fill="#f34b7d"/>
-      <text x="18" y="11" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="600" fill="#F8FAFC">C++</text>
-      <text x="246" y="11" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#CBD5E1">0.9%</text>
+      <circle cx="6" cy="7" r="4.5" fill="#3572A5"/>
+      <text x="18" y="11" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="600" fill="#F8FAFC">Python</text>
+      <text x="246" y="11" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#CBD5E1">1.0%</text>
       <rect x="0" y="19" width="246" height="6" rx="3" fill="#1E293B"/>
-      <rect x="0" y="19" width="6" height="6" rx="3" fill="#f34b7d">
+      <rect x="0" y="19" width="6" height="6" rx="3" fill="#3572A5">
         <animate attributeName="opacity" values="0.82;1;0.82" dur="3.9s" repeatCount="indefinite"/>
       </rect>
     </g>
